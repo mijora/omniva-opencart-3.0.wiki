@@ -14,11 +14,11 @@ http://opencart30.omniva.mijora.lt/admin/index.php
 
 ***
 
-[Download installation instruction (PDF)](https://mijora.ams3.digitaloceanspaces.com/omniva%20opencart%203_0%20diegimo.pdf)
+[Download installation instruction (PDF) (LT)](https://mijora.ams3.digitaloceanspaces.com/omniva%20opencart%203_0%20diegimo.pdf)
 
-[Download user guide (PDF)](https://mijora.ams3.digitaloceanspaces.com/OPENCART%203.0%20instrukcija.pdf)
+[Download user guide (PDF) (LT)](https://mijora.ams3.digitaloceanspaces.com/OPENCART%203.0%20instrukcija.pdf)
 
-[User guide video](https://mijora.ams3.digitaloceanspaces.com/Opencart%202.3%202018.webm)
+[User guide video (LT)](https://mijora.ams3.digitaloceanspaces.com/Opencart%202.3%202018.webm)
 
 _Demo_<br>
 http://opencart30.omniva.mijora.lt/admin/index.php
